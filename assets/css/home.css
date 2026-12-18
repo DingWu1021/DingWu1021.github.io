@@ -133,6 +133,14 @@
         font-size: 13px;
     }
 
+    .publication-authors a {
+        white-space: nowrap;
+    }
+
+    .publication-authors a:not(:hover):not(:focus-visible) {
+        color: inherit;
+    }
+
     .publication-authors .publication-author-me {
         color: #111827 !important;
         font-style: normal;

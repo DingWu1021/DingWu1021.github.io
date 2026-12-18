@@ -22,6 +22,7 @@ News
 ---------------
 <div class="news-box">
   <ul class="news-list">
+    <li><span class="news-date"><em>2026.11</em></span> 🎉🎉 One paper (VisSearch-Bench) was accepted to AAAI 2027.</li>
     <li><span class="news-date"><em>2026.08</em></span> 🎉🎉 Two papers (CSRS and DBAgent) were accepted to EMNLP 2026.</li>
     <li><span class="news-date"><em>2026.08</em></span> 🎉🎉 One paper (KBMR) was accepted to ACM MM 2026.</li>
     <li><span class="news-date"><em>2026.07</em></span> 🚀 We open-sourced SearchOS, a large-scale agent for broad information gathering.</li>
@@ -68,6 +69,17 @@ Publications
 <div class="pub-button-container">
   <span class="pub-button active">Core Publications</span>
 </div>
+
+<div class="publication-card"><div class="publication-card__inner">
+  <div class="pub-media-rotator"><img src="VisSearch-Bench/assets/figures/overview.webp" alt="VisSearch-Bench Figure 2 shows seven examples across five types of visual search tasks" loading="lazy"></div>
+  <div class="publication-card__content"><strong>VisSearch-Bench: Evaluating Long Horizon Visual Search in Multimodal Agents</strong><br>
+  <i class="publication-authors"><strong class="publication-author-me"><a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wu,+Z" target="_blank" rel="noopener noreferrer">ZhengXian Wu†</a></strong>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Nie,+Q" target="_blank" rel="noopener noreferrer">Qianhao Nie†</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Chen,+Z" target="_blank" rel="noopener noreferrer">Zhuohong Chen†</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Gao,+J" target="_blank" rel="noopener noreferrer">Junjie Gao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+Y" target="_blank" rel="noopener noreferrer">Yuyao Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yu,+Y" target="_blank" rel="noopener noreferrer">Yunyao Yu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xu,+H" target="_blank" rel="noopener noreferrer">Hangrui Xu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Cheng,+C" target="_blank" rel="noopener noreferrer">Cheng Cheng</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ma,+G" target="_blank" rel="noopener noreferrer">Guiyu Ma</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+J" target="_blank" rel="noopener noreferrer">Jin Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xu,+X" target="_blank" rel="noopener noreferrer">Xingzhong Xu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yang,+K" target="_blank" rel="noopener noreferrer">Kai Yang✉</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+H" target="_blank" rel="noopener noreferrer">Haoqian Wang✉</a>.</i><br>
+  VisSearch-Bench uses 204 human-written tasks to test how well multimodal agents connect visual clues across multiple web searches.<br>
+  <b><i class="publication-venue">AAAI 2027</i></b>
+  <a href="https://arxiv.org/abs/2611.04894" target="_blank" rel="noopener noreferrer"><em>[arXiv]</em></a>
+  <a href="https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1" target="_blank" rel="noopener noreferrer"><em>[Hugging&nbsp;Face]</em></a>
+  <a href="https://dingwu1021.github.io/VisSearch-Bench/" target="_blank" rel="noopener noreferrer"><em>[project]</em></a>&nbsp;<a href="https://github.com/antins-labs/VisSearch-Bench-v1" target="_blank" rel="noopener noreferrer"><em>[code]</em></a></div>
+</div></div>
 
 <div class="publication-card"><div class="publication-card__inner">
   <div class="pub-media-rotator"><img src="images/publications/promsa.png" alt="Overview of the ProMSA progressive multimodal search agent" loading="lazy"></div>
