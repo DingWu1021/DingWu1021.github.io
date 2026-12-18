@@ -168,13 +168,3 @@ Publications
   <a href="https://arxiv.org/abs/2602.00104" target="_blank" rel="noopener noreferrer"><em>[arXiv]</em></a>
   <a href="https://github.com/czh24/R3G" target="_blank" rel="noopener noreferrer"><em>[code]</em></a></div>
 </div></div>
-
-<div class="publication-card"><div class="publication-card__inner">
-  <div class="pub-media-rotator"><img src="images/publications/psgait.png" alt="Overview of the PSGait parsing-skeleton representation" loading="lazy"></div>
-  <div class="publication-card__content"><strong>PSGait: Gait Recognition using Parsing Skeleton</strong><br>
-  <i class="publication-authors">Hangrui Xu†, <strong class="publication-author-me">Zhengxian Wu†</strong>, Chuanrui Zhang, Zhuohong Chen, Zhifang Liu, Peng Jiao, Haoqian Wang✉.</i><br>
-  PSGait combines silhouettes with a parsing-skeleton representation that captures fine-grained human-part shapes and dynamics for robust in-the-wild recognition.<br>
-  <b><i class="publication-venue">ICASSP 2026</i></b>
-  <a href="https://arxiv.org/abs/2503.12047" target="_blank" rel="noopener noreferrer"><em>[arXiv]</em></a>
-  <a href="https://github.com/realHarryX/PSGait" target="_blank" rel="noopener noreferrer"><em>[code]</em></a></div>
-</div></div>
